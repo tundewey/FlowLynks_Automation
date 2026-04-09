@@ -8,10 +8,10 @@ Next.js + TypeScript + Tailwind. App code lives in this folder (`web`) inside **
 2. Go to this app root:
 
    ```bash
-   cd FlowLynksFolder/web
+   cd FlowLynksFolder/FlowLynks_Automation
    ```
 
-   (Full path on this machine: `c:\Users\USER\Andela\FlowLynksFolder\web`.)
+   (Full path on this machine: `c:\Users\USER\Andela\FlowLynksFolder\FlowLynks_Automation`.)
 
 3. Install dependencies (first time or after `package.json` changes):
 
